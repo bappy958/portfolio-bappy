@@ -34,7 +34,7 @@ export default function Home() {
       </div>
 
       <div className="relative z-20">
-        <Hero3D reduced={false} />
+        <Hero3D />
         <About />
         <Skills />
         <Education />
